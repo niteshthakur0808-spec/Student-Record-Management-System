@@ -1,0 +1,173 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Student Information - Technical Theme</title>  
+  
+<style> *{     margin:0;     padding:0;     box-sizing:border-box;  
+    font-family:'Segoe UI',sans-serif;  
+}  
+  
+body{  
+    display:flex;     justify-content:center;     align-items:center;     min-height:100vh;  
+    background:linear
+gradient(135deg,#06142e,#0a192f,#112240);     overflow:hidden;  
+    position:relative;  
+}  
+  
+/* Digital Grid Background */ 
+body::before{     content:"";     position:absolute;     width:100%;  
+    height:100%;     background-image:  
+    linear-gradient(rgba(0,255,255,0.08) 1px, transparent 1px),     linear
+gradient(90deg, rgba(0,255,255,0.08) 1px, transparent 1px);     background-size:40px 
+40px;  
+    animation:gridMove 10s linear infinite;  
+}  
+  
+@keyframes gridMove{  
+    from{  
+        transform:translateY(0);  
+    }  
+    to{  
+        transform:translateY(40px);  
+    }  
+}  
+  
+/* Floating Binary Code */ .binary span{     position:absolute;     bottom:
+100px;     color:rgba(0,255,255,0.25);     font-size:18px;  
+    font-family:"Courier New", monospace;  
+    letter-spacing:3px;     writing-mode:vertical-rl;     text
+orientation:mixed;     animation:binaryFlow 12s linear infinite;     user-select:none;  
+}  
+  
+.binary span:nth-child(1){left:8%; animation-delay:0s;}  
+.binary span:nth-child(2){left:20%; animation-delay:2s;}  
+.binary span:nth-child(3){left:32%; animation-delay:4s;}  
+.binary span:nth-child(4){left:44%; animation-delay:1s;}  
+.binary span:nth-child(5){left:56%; animation-delay:3s;}  
+.binary span:nth-child(6){left:68%; animation-delay:5s;}  
+.binary span:nth-child(7){left:80%; animation-delay:2s;}  
+.binary span:nth-child(8){left:92%; animation-delay:4s;}  
+  
+@keyframes binaryFlow{  
+    0%{  
+        transform:translateY(0);  
+        opacity:0;  
+    }  
+    10%{         opacity:1;  
+    }  
+    90%{         opacity:1;  
+    }  
+    100%{         transform:translateY(-120vh);  
+        opacity:0;  
+    }  
+}  
+  
+/* Student Information Card */ 
+.container{     position:relative;     width:600px;     padding:25px;     border
+radius:20px;     background:rgba(10,20,40,0.88);     backdrop
+filter:blur(10px);     border:2px solid #00ffff;     z-index:10;  
+    animation:glowBox 2s infinite alternate;  
+}  
+  
+@keyframes glowBox{  
+    0%{         box-shadow:0 0 10px #00ffff;  
+        border-color:#00ffff;  
+    }  
+    50%{         box-shadow:0 0 25px #00ff99;  
+        border-color:#00ff99;  
+    }  
+    100%{         box-shadow:0 0 35px #00ffff;  
+        border-color:#00ffff;  
+    }  
+}  
+  
+h1{     text-align:center;     margin-bottom:20px;     text
+transform:uppercase;     letter-spacing:3px;  
+    animation:blinkTitle 2s infinite;  
+}  
+  
+@keyframes blinkTitle{  
+    0%{         color:#00ffff;         text-shadow:0 0 10px #00ffff;  
+    }  
+    50%{         color:#00ff99;         text-shadow:0 0 20px #00ff99;  
+    }  
+    100%{         color:#00ffff;         text-shadow:0 0 10px #00ffff;  
+    }  
+}  
+  
+table{     width:100%;  
+    border-collapse:collapse;  
+}  
+  
+td{     padding:14px;  
+    border-bottom:1px solid rgba(0,255,255,0.25);  
+}  
+  
+td:first-child{     width:40%;     color:#00ffff;     font-weight:bold;  
+    background:rgba(0,255,255,0.08);  
+}  
+  
+td:last-child{     color:#ffffff;  
+}  
+  
+tr:hover{     background:rgba(9, 158, 158, 0.12);  
+    transition:0.4s;  
+}  
+ .footer{     margin-top:15px;     text-align:center;     color:#7dd3fc;     font
+size:14px;     animation:blinkFooter 3s infinite;  
+}  
+  
+@keyframes blinkFooter{  
+    50%{  
+        color:#0f9196;  
+    }  
+}  
+</style>  
+</head>  
+  
+<body>  
+  
+<!-- Floating Binary Code -->  
+<div class="binary">  
+    <span>010101010101</span>  
+    <span>110011001100</span>  
+    <span>101010101010</span>  
+    <span>011001100110</span>  
+    <span>111000111000</span>  
+    <span>100110011001</span>  
+    <span>001100110011</span>  
+    <span>101101101101</span>  
+</div>  
+  
+<!-- Student Information -->  
+<div class="container">  
+    <h1>Student Information</h1>  
+  
+    <table>  
+        <tr>  
+            <td>Register Number</td>  
+            <td>JBCA25050</td>  
+        </tr>  
+        <tr>  
+            <td>Name</td>  
+            <td>Nitesh G. Thakur</td>  
+        </tr>  
+        <tr>  
+            <td>Mobile Number</td>  
+            <td>1234567890</td>  
+        </tr>  
+        <tr>  
+            <td>Date of Birth</td>  
+            <td>27 / 04 / 2006</td>  
+        </tr>  
+        <tr>  
+            <td>Email ID</td>  
+            <td>niteshthakur0808@gmail.com</td>  
+        </tr>  
+    </table>  
+</div>  
+  
+</body>  
+</html>   
